@@ -4,32 +4,37 @@ nav_order: 0
 permalink: /
 ---
 
-#### Multiomics specialist | Data Scientist | Founder of El Arkhe
+#### Founder of Arkhe MultiOmics | Computational Biologist | Single-Cell & Multi-Omics Data Scientist
 ---
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Cynthia%20SC-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/cynthiacardinault/)
-[![El Arkhe](https://img.shields.io/badge/El%20Arkhe-Multi--Omics%20Training-purple?style=flat)](https://elarkhe.github.io/talleres/)
-[![YouTube](https://img.shields.io/badge/YouTube-Arkhe%20Multi--Omics%20Channel-red?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/@arkhe_multiomics/playlists)
+Hi, I'm Cynthia 👋
 
+I'm a data scientist and multi-omics specialist who brings together biology, statistics and computer science to answer biological questions. My work centres on single-cell and single-nucleus data (scRNA-seq, snRNA-seq and snATAC-seq): taking complex datasets and turning them into clear, reproducible and defensible results.
 
-Hi,
+### What I do
 
-I’m a data scientist and multi-omics specialist who loves bringing together biology, statistics, and computer science to address complex biological questions.
+As Founder of *Arkhe MultiOmics*, I offer bioinformatics consulting and training for academic and private research groups:
 
-As the Founder of El Arkhe, I lead two complementary initiatives:
+- **Analysis projects in stages.** We define the question and scope first, then deliver in stages with clear decisions, documented results and a defined budget.
+- **Reproducible workflows.** Every analysis runs in a pinned, documented environment that your team can rerun and extend.
+- **Single-cell and multi-omics analysis.** Quality control, cell-type annotation, chromatin accessibility and motif analysis, co-expression and population-level analyses, and RNA + ATAC integration.
+- **Training.** Hands-on workshops that build in-house analytical capacity.
+- **In development.** Automated, reusable pipelines (for example, data quality control) that teams can run on new datasets.
 
-*Arkhe Multiomics*: focused on advanced training and methodological programs in omics technologies. We collaborate with academic and private research groups to strengthen analytical capacity and support scalable research infrastructure.
+### Let's work together
 
-*Arkhe Cuentos Moleculares*: an educational and cultural platform dedicated to the omics sciences through multiple languages. We work to communicate molecular biology concepts in an accessible, jargon-free way, contributing to the broader cultural understanding of science.
-
-I am open to scientific collaboration and strategic program development.
+I'm open to scientific collaborations, analysis projects and training programs. If your lab or company is generating omics data and needs analysis, a second opinion or a team that can run it on its own, get in touch.
 
 Thank you for visiting my website.
 
-*Cynthia S Cardinault*
+*Cynthia Soto-Cardinault*
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Cynthia%20SC-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/cynthiacardinault/)
+[![Arkhe MultiOmics](https://img.shields.io/badge/Arkhe-Consulting%20%26%20Training-purple?style=flat)](https://el-arkhe.github.io/)
+[![Workshops](https://img.shields.io/badge/El%20Arkhe-Workshops-purple?style=flat)](https://el-arkhe.github.io/talleres/)
 
 ---
 
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=el-arkhe.scrnaseq-workshop)
 
-© El Arkhe · Talleres Multiomics . Cuentos Moléculares
+© Arkhe Multiomics
