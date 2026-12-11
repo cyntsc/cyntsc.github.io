@@ -4,8 +4,6 @@ nav_order: 0
 permalink: /
 ---
 
-</div>
-
 <div class="profile-links">
 
   <a href="mailto:elarkhe@gmail.com">
