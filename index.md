@@ -4,6 +4,10 @@ nav_order: 0
 permalink: /
 ---
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Cynthia%20SC-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/cynthiacardinault/) 
+[![Arkhe MultiOmics](https://img.shields.io/badge/Arkhe-Consulting%20%26%20Training-purple?style=flat)](https://el-arkhe.github.io/)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-red?style=flat&logo=gmail)](mailto:elarkhe@gmail.com)
+
 #### Founder of Arkhe MultiOmics | Computational Biologist | Single-Cell & Multi-Omics Data Scientist
 ---
 
@@ -21,17 +25,12 @@ As Founder of *Arkhe MultiOmics*, I offer bioinformatics consulting and training
 - **Training.** Hands-on workshops that build in-house analytical capacity.
 - **In development.** Automated, reusable pipelines (for example, data quality control) that teams can run on new datasets.
 
-### Let's work together
 
 I'm open to scientific collaborations, analysis projects and training programs. If your lab or company is generating omics data and needs analysis, a second opinion or a team that can run it on its own, get in touch.
 
 Thank you for visiting my website.
 
 *Cynthia Soto-Cardinault*
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Cynthia%20SC-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/cynthiacardinault/)
-[![Arkhe MultiOmics](https://img.shields.io/badge/Arkhe-Consulting%20%26%20Training-purple?style=flat)](https://el-arkhe.github.io/)
-[![Workshops](https://img.shields.io/badge/El%20Arkhe-Workshops-purple?style=flat)](https://el-arkhe.github.io/talleres/)
 
 ---
 
