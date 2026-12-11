@@ -197,7 +197,7 @@ Through **[Arkhe MultiOmics](https://el-arkhe.github.io)** I offer:
 - **Omics data analysis:** single-cell and single-nucleus RNA-seq, snATAC-seq and multiome, spatial transcriptomics, and bulk RNA-seq with co-expression networks.
 - **Specialized training:** hands-on workshops that build in-house analytical capacity in research teams and institutions.
 
-[![Arkhe MultiOmics](https://img.shields.io/badge/Arkhe%20MultiOmics-Services%20%26%20Workshops-purple?style=for-the-badge)](https://el-arkhe.github.io)
+<a href="https://el-arkhe.github.io" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Arkhe%20MultiOmics-Services%20%26%20Workshops-purple?style=for-the-badge" alt="Arkhe MultiOmics"></a>
 
 ---
 
