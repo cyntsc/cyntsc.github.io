@@ -176,23 +176,23 @@ Every project follows the same principles, whatever the dataset:
 
 <!-- Confirm with each client before publishing; keep descriptions anonymized. -->
 
+**Single-cell RNA-seq training** · Arkhe MultiOmics, 2026  
+Hands-on workshop built on real datasets, with openly available materials ([GitHub](https://github.com/el-arkhe/scrnaseq-workshop)).
+
 **Single-nucleus transcriptomics for target discovery** · US biotech · 2026  
 Hypothalamic snRNA-seq analysis (~36,000 nuclei, three preparations) to assess where a transcriptional regulator and its partner factors are expressed. Delivered staged reports, a quantitative definition of "cell-type restricted" expression, and a reproducible environment the client's team can rerun.
 
 **Multi-omic spatial mapping of the human habenula** · Lieber Institute for Brain Development · 2023-2026  
 Contributed to collaborative neurogenomics research integrating single-nucleus RNA-seq, chromatin accessibility and spatial transcriptomics ([preprint, 2026](https://www.biorxiv.org/content/10.64898/2026.09.30.755667v2)).
 
-**Co-expression network analysis of plant defense** · CICY · Genes · 2023 
-Led the computational work, from software, methods and data curation to formal analysis, visualization and the first draft of the paper. Integrated 25 public Arabidopsis RNA-seq samples from three fungal infections and healthy controls into one reproducible pipeline, then compared co-expression networks of healthy and infected plants. This identified an infection-specific gene module linked to both main pathogens and enriched for defense functions (paper · code · Zenodo).
-
-**Single-cell RNA-seq training** · Arkhe MultiOmics  
-Hands-on workshop built on real datasets, with openly available materials ([GitHub](https://github.com/el-arkhe/scrnaseq-workshop)).
+**Co-expression network analysis of plant defense** · CICY · Genes · 2018-2023 
+Led the computational work, from software, methods and data curation to formal analysis, visualization and the first draft of the paper. Integrated 25 public Arabidopsis RNA-seq samples from three fungal infections and healthy controls into one reproducible pipeline, then compared co-expression networks of healthy and infected plants. This identified an infection-specific gene module linked to both main pathogens and enriched for defense functions ([Network Analysis of Publicly Available RNA-seq Provides Insights into the Molecular Mechanisms of Plant Defense against Multiple Fungal Pathogens in Arabidopsis thaliana, 2023](https://www.mdpi.com/2073-4425/14/12/2223)).
 
 ---
 
 ## Consulting & Training
 
-Through **[Arkhe MultiOmics](https://el-arkhe.github.io)** I offer:
+Through **Arkhe MultiOmics** I offer:
 
 - **Omics data analysis:** single-cell and single-nucleus RNA-seq, snATAC-seq and multiome, spatial transcriptomics, and bulk RNA-seq with co-expression networks.
 - **Specialized training:** hands-on workshops that build in-house analytical capacity in research teams and institutions.
