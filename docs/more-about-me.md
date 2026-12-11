@@ -96,18 +96,18 @@ permalink: /more-about-me/
     <h1>Cynthia Soto-Cardinault, PhD</h1>
 
     <div class="profile-role">
-      Computational Biologist
+      Computational Biology Consultant &amp; Multi-Omics Specialist
     </div>
 
     <div class="profile-specialty">
-      Multi-Omics Data Analysis &amp;
-      Bioinformatics Consulting
+      Single-cell, single-nucleus &amp; spatial omics ·
+      Reproducible bioinformatics workflows
     </div>
 
     <p class="profile-founder">
-      Founder of
+      Founder &amp; Lead Scientist,
       <a href="https://el-arkhe.github.io">
-        Arkhe Multiomics
+        Arkhe MultiOmics
       </a>
     </p>
 
@@ -150,65 +150,69 @@ permalink: /more-about-me/
 
 ## Profile
 
-I am a **computational biologist and multi-omics data specialist** with a background in computer science, molecular biology, and computational genomics.
+I am a **computational biologist and multi-omics specialist** with a background in computer science, molecular biology and computational genomics.
 
-My work focuses on transforming complex biological datasets into meaningful scientific insights through **bioinformatics analysis, integrative approaches, and reproducible computational workflows**.
+I lead bioinformatics projects from the scientific question to a result a team can act on: defining scope, choosing the right analytical approach, and delivering findings that are **reproducible, documented and traceable to their source data**.
 
-My research experience spans **plant molecular biology and human neurogenomics**, with expertise in transcriptomic, epigenomic, and spatial data analysis. I am particularly interested in applying computational approaches across diverse biological systems, organisms, and research areas.
+My research experience spans **human neurogenomics and plant molecular biology**, with hands-on expertise in single-nucleus transcriptomics, chromatin accessibility and spatial data.
 
-As founder of **Arkhe Multiomics**, I provide specialized bioinformatics consulting and technical training for researchers, laboratories, and academic institutions.
-
-**Open to international research collaborations, consulting projects, and specialized technical training.**
-
+As founder of **[Arkhe MultiOmics](https://el-arkhe.github.io)**, I lead consulting and training projects for academic research groups and biotech companies.
 
 ---
 
-## Research Collaboration & Services
+## How I Work
 
-I collaborate with researchers and scientific teams seeking computational support for their omics research projects.
+Every project follows the same principles, whatever the dataset:
 
-### Omics Data Analysis & Bioinformatics Consulting
+- **Scope before analysis.** We agree on the biological question, the data and the decision criteria before any heavy computation starts.
+- **Staged delivery with explicit decisions.** Work is delivered in stages, each with a short report, so the client confirms direction at each step rather than at the end.
+- **Transparent budgets.** Estimates are given per stage, with a not-to-exceed limit and any additional hours agreed in advance.
+- **Reproducibility by default.** Analyses run in pinned, documented environments that the client's team can rerun and extend.
+- **Every number has a source.** Each figure and value in a report points to the table and script that produced it.
 
+---
 
-- **Bulk RNA-seq:** Differential expression, functional interpretation, and gene co-expression networks.
-- **Single-cell & single-nucleus RNA-seq:** Quality control, clustering, cell-type annotation, and exploratory analysis.
-- **Single-cell multiome:** Integrated analysis of gene expression and chromatin accessibility.
-- **Spatial transcriptomics:** Spatial gene expression patterns and cellular organization.
-- **Reproducible workflows:** Computational pipelines, documentation, and analytical best practices.
+## Selected Engagements
 
-Projects can be tailored to specific datasets, research questions, and computational requirements.
+<!-- Confirm with each client before publishing; keep descriptions anonymized. -->
 
-### Specialized Technical Training
+**Single-nucleus transcriptomics for target discovery** · US biotech · 2026  
+Hypothalamic snRNA-seq analysis (~36,000 nuclei, three preparations) to assess where a transcriptional regulator and its partner factors are expressed. Delivered staged reports, a quantitative definition of "cell-type restricted" expression, and a reproducible environment the client's team can rerun.
 
-Through [Arkhe Multiomics](https://elarkhe.github.io), I develop and deliver **hands-on bioinformatics training** for research laboratories, universities, and scientific institutions.
+**Multi-omic spatial mapping of the human habenula** · Lieber Institute for Brain Development · 2023-2026  
+Contributed to collaborative neurogenomics research integrating single-nucleus RNA-seq, chromatin accessibility and spatial transcriptomics ([preprint, 2026](https://www.biorxiv.org/content/10.64898/2026.09.30.755667v2)).
 
-Training activities include:
+**Co-expression network analysis of plant defense** · CICY · Genes · 2023 
+Led the computational work, from software, methods and data curation to formal analysis, visualization and the first draft of the paper. Integrated 25 public Arabidopsis RNA-seq samples from three fungal infections and healthy controls into one reproducible pipeline, then compared co-expression networks of healthy and infected plants. This identified an infection-specific gene module linked to both main pathogens and enriched for defense functions (paper · code · Zenodo).
 
-- Practical workshops using real biological datasets.
-- Guided analysis with R/Python and bioinformatics tools.
-- Single-cell, multiome, and spatial transcriptomics workflows.
-- Training adapted to research teams and institutional needs.
+**Single-cell RNA-seq training** · Arkhe MultiOmics  
+Hands-on workshop built on real datasets, with openly available materials ([GitHub](https://github.com/el-arkhe/scrnaseq-workshop)).
 
-The goal is to help researchers develop practical analytical skills and apply reproducible workflows to their own projects.
+---
 
-**Have an omics dataset, a research challenge, or a team seeking computational expertise?**
+## Consulting & Training
+
+Through **[Arkhe MultiOmics](https://el-arkhe.github.io)** I offer:
+
+- **Omics data analysis:** single-cell and single-nucleus RNA-seq, snATAC-seq and multiome, spatial transcriptomics, and bulk RNA-seq with co-expression networks.
+- **Specialized training:** hands-on workshops that build in-house analytical capacity in research teams and institutions.
+
+[![Arkhe MultiOmics](https://img.shields.io/badge/Arkhe%20MultiOmics-Services%20%26%20Workshops-purple?style=for-the-badge)](https://el-arkhe.github.io)
 
 ---
 
 ## Research Interests
 
-My research focuses on **computational biology and high-dimensional omics data analysis**, with two primary areas of interest:
+- **Neuroscience & disease:** single-nucleus, chromatin accessibility and spatial data to study cellular heterogeneity and molecular organization in the brain.
+- **Plant–pathogen interactions:** transcriptomics and gene co-expression networks to study plant defense, with growing interest in single-cell and spatial methods.
 
-- **Neuroscience & Disease:** Single-cell, single-nucleus, and spatial transcriptomics to investigate cellular heterogeneity and molecular organization in the human brain.
-- **Plant–Pathogen Interactions:** Transcriptomics and gene co-expression networks to investigate plant defense mechanisms, with growing interest in single-cell and spatial transcriptomics.
-
-I am particularly interested in integrative approaches combining transcriptomic, epigenomic, and spatial information to investigate complex biological systems.
-
-[![Let's Collaborate](https://img.shields.io/badge/Let's%20Collaborate-Contact%20Me-purple?style=for-the-badge)](mailto:elarkhe@gmail.com)
+I am particularly interested in integrative approaches that combine transcriptomic, epigenomic and spatial information.
 
 ---
 
 ## Publications
+
+### Computational biology
 
 Montgomery KD, Werner JM, Eagles NJ, Liu C, **Cardinault CS**, Bach SV, Chandra A, Zhang R, Maguire SE, Divecha HR, et al.  
 [Multi-omic spatial mapping of the human habenula defines the molecular and anatomical organization of medial and lateral subregions.](https://www.biorxiv.org/content/10.64898/2026.09.30.755667v2)  
@@ -221,6 +225,8 @@ Soto-Cardinault C, Childs KL, Góngora-Castillo E.
 Soto-Cardinault CG, Duarte-Aké F, De-la-Peña C, Góngora-Castillo E.  
 [DNA Methylation and Transcriptomic Next-Generation Technologies in Cereal Genomics.](https://pubmed.ncbi.nlm.nih.gov/31541439/)  
 ***Methods Mol Biol.*** 2020;2072:65–84
+
+### Education & training research
 
 Soto C, Ucán JP, Aguilar RA.  
 [Diseñando entornos virtuales de aprendizaje para el análisis de la colaboración con UWE.](https://biblat.unam.mx/en/revista/abstraction-application/articulo/disenando-entornos-virtuales-de-aprendizaje-para-el-analisis-de-la-colaboracion-con-uwe)  
@@ -238,61 +244,37 @@ Soto C, Menéndez V, Aguilar R.
 
 ## Technical Expertise
 
-My computational experience includes the analysis of transcriptomic, epigenomic, and spatial omics datasets using R, Python, and high-performance computing environments.
-
-### Core Bioinformatics Ecosystem
-
 - **Programming & environments:** R, Python, Bash/Shell, Linux, HPC (SLURM/SGE), Git/GitHub.
 - **Single-cell & spatial analysis:** Seurat, Signac, SpatialExperiment, spatialLIBD, scran, scater, bluster.
 - **Transcriptomics & network analysis:** WGCNA, DESeq2, ggplot2, tidyverse, ComplexHeatmap.
 - **10x Genomics pipelines:** Cell Ranger, Cell Ranger ARC, Space Ranger.
 - **RNA-seq preprocessing & quantification:** FastQC, Trimmomatic, STAR, HISAT2, Salmon, Kallisto, HTSeq.
 
-I prioritize **reproducibility, biological interpretation, and clear documentation**, adapting computational approaches to the scientific questions and characteristics of each dataset.
-
 ---
 
-## Research Background & Experience
+## Background & Education
 
-My background combines **computer science, molecular biology, and computational genomics**, with research experience spanning plant biology and human neuroscience.
+My path combines **computer science, molecular biology and computational genomics**. During my PhD at the **Centro de Investigación Científica de Yucatán (CICY)** I studied plant defense mechanisms with bulk RNA-seq and co-expression networks. At the **Lieber Institute for Brain Development (LIBD)** I contributed to neurogenomics research integrating single-nucleus, chromatin accessibility and spatial data.
 
-During my PhD at the **Centro de Investigación Científica de Yucatán (CICY)**, I investigated plant defense mechanisms using bulk RNA-seq and gene co-expression network analysis.
-
-At the **Lieber Institute for Brain Development (LIBD)**, I contributed to collaborative neurogenomics research integrating **single-nucleus RNA-seq, chromatin accessibility, and spatial transcriptomics** to investigate cellular and molecular organization in the human brain.
-
-Today, as founder of **[Arkhe Multiomics](https://elarkhe.github.io)**, I apply this interdisciplinary experience to support research teams through **omics data analysis, bioinformatics consulting, and specialized technical training**.
-
----
-
-## Education
-
-**PhD in Biological Sciences**  
-Biotechnology specialization  
-Centro de Investigación Científica de Yucatán (CICY), Mexico  
-2019–2023
+**PhD in Biological Sciences**, Biotechnology specialization  
+Centro de Investigación Científica de Yucatán (CICY), Mexico · 2019–2023
 
 **MSc in Computer Science**  
-Universidad Autónoma de Yucatán, Mexico  
-2013–2016
+Universidad Autónoma de Yucatán, Mexico · 2013–2016
 
 **BSc in Computer Science**  
 Universidad Autónoma de Tamaulipas, Mexico
 
-For additional academic background and recognitions:
-
-[Education](https://www.linkedin.com/in/cynthiacardinault/details/education/) · [Honors & Awards](https://www.linkedin.com/in/cynthiacardinault/details/honors/)
+More details: [Education](https://www.linkedin.com/in/cynthiacardinault/details/education/) · [Honors & Awards](https://www.linkedin.com/in/cynthiacardinault/details/honors/)
 
 ---
 
-## Let's Collaborate
+## Let's Work Together
 
-Are you working with an omics dataset, planning a bioinformatics analysis, or looking to strengthen your team's computational skills?
+I work with **research laboratories, principal investigators, biotech and pharma companies, and institutions worldwide**, whether you need a scoped analysis project, a second opinion on existing results, or training for your team.
 
-I welcome inquiries from **research laboratories, principal investigators, universities, and scientific institutions worldwide**.
+[![Contact](https://img.shields.io/badge/Contact-elarkhe%40gmail.com-purple?style=for-the-badge&logo=gmail)](mailto:elarkhe@gmail.com)
 
-Whether you need support for a specific analysis, a collaborative research project, or specialized technical training, I would be happy to discuss your goals.
-
-[![Let's Collaborate](https://img.shields.io/badge/Let's%20Collaborate-Contact%20Me-purple?style=for-the-badge)](mailto:elarkhe@gmail.com)
 ---
 
-*Last updated: October 2026*
+*Last updated: December 2026*
