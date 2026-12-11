@@ -93,7 +93,7 @@ permalink: /more-about-me/
 
   <div class="profile-intro">
 
-    <h1>Cynthia Soto-Cardinault, PhD</h1>
+    <h2>Cynthia Soto-Cardinault, PhD</h2>
 
     <div class="profile-role">
       Computational Biology Consultant &amp; Multi-Omics Specialist

@@ -4,7 +4,7 @@ nav_order: 0
 permalink: /
 ---
 
-#### Founder of Arkhe Multiomics
+### Founder of Arkhe Multiomics
 Computational Biology Consultant & Multi-Omics Data Specialist
 
 [![Arkhe MultiOmics](https://img.shields.io/badge/Arkhe-Consulting%20%26%20Training-purple?style=flat)](https://el-arkhe.github.io/)
