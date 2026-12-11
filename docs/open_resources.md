@@ -4,9 +4,25 @@ nav_order: 2
 permalink: /open_resources/
 ---
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Cynthia%20SC-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/cynthiacardinault/)
-[![El Arkhe](https://img.shields.io/badge/El%20Arkhe-Multi--Omics%20Training-purple?style=flat)](https://el-arkhe.github.io/talleres/)
-[![YouTube](https://img.shields.io/badge/YouTube-Arkhe%20Multi--Omics%20Channel-red?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/@arkhe_multiomics/playlists)
+<div class="profile-links">
+
+  <a href="mailto:elarkhe@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-red?style=flat&amp;logo=gmail" alt="Email">
+  </a>
+
+  <a href="https://www.linkedin.com/in/cyntsc/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&amp;logo=linkedin" alt="LinkedIn">
+  </a>
+
+  <a href="https://el-arkhe.github.io" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Arkhe-Multiomics-purple?style=flat" alt="El Arkhe">
+  </a>
+
+  <a href="https://orcid.org/0000-0002-6877-514X" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/ORCID-Researcher-green?style=flat&amp;logo=orcid" alt="ORCID">
+  </a>
+
+</div>
 
 * TOC
 {:toc}
@@ -102,4 +118,13 @@ Compiles a set of talks and presentations in which I discussed topics in molecul
   </iframe>
 </div>
 
+
+[![Contact](https://img.shields.io/badge/Contact-elarkhe%40gmail.com-purple?style=for-the-badge&logo=gmail)](mailto:elarkhe@gmail.com)
+
 ---
+
+*Updated: December 2026*
+
+![Visitors](https://visitor-badge.laobi.icu/badge?page_id=el-arkhe.scrnaseq-workshop)
+
+© Arkhe Multiomics
