@@ -106,7 +106,7 @@ permalink: /more-about-me/
 
     <p class="profile-founder">
       Founder of
-      <a href="https://elarkhe.github.io">
+      <a href="https://el-arkhe.github.io">
         Arkhe Multiomics
       </a>
     </p>
@@ -128,11 +128,11 @@ permalink: /more-about-me/
 
 <div class="profile-links">
 
-  <a href="https://www.linkedin.com/in/cynthiacardinault/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&amp;logo=linkedin" alt="LinkedIn">
+  <a href="mailto:elarkhe@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-red?style=flat&amp;logo=gmail" alt="Email">
   </a>
 
-  <a href="https://elarkhe.github.io">
+  <a href="https://el-arkhe.github.io">
     <img src="https://img.shields.io/badge/Arkhe-Multiomics-purple?style=flat" alt="El Arkhe">
   </a>
 
@@ -159,8 +159,6 @@ My research experience spans **plant molecular biology and human neurogenomics**
 As founder of **Arkhe Multiomics**, I provide specialized bioinformatics consulting and technical training for researchers, laboratories, and academic institutions.
 
 **Open to international research collaborations, consulting projects, and specialized technical training.**
-
-[![Let's Collaborate](https://img.shields.io/badge/Let's%20Collaborate-Contact%20Me-purple?style=for-the-badge)](mailto:elarkhe@gmail.com)
 
 
 ---
@@ -195,8 +193,6 @@ The goal is to help researchers develop practical analytical skills and apply re
 
 **Have an omics dataset, a research challenge, or a team seeking computational expertise?**
 
-[![Let's Collaborate](https://img.shields.io/badge/Let's%20Collaborate-Contact%20Me-purple?style=for-the-badge)](mailto:elarkhe@gmail.com)
-
 ---
 
 ## Research Interests
@@ -207,6 +203,8 @@ My research focuses on **computational biology and high-dimensional omics data a
 - **Plant–Pathogen Interactions:** Transcriptomics and gene co-expression networks to investigate plant defense mechanisms, with growing interest in single-cell and spatial transcriptomics.
 
 I am particularly interested in integrative approaches combining transcriptomic, epigenomic, and spatial information to investigate complex biological systems.
+
+[![Let's Collaborate](https://img.shields.io/badge/Let's%20Collaborate-Contact%20Me-purple?style=for-the-badge)](mailto:elarkhe@gmail.com)
 
 ---
 
