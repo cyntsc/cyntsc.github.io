@@ -132,15 +132,11 @@ permalink: /more-about-me/
     <img src="https://img.shields.io/badge/Email-Contact_Me-red?style=flat&amp;logo=gmail" alt="Email">
   </a>
 
-  <a href="https://el-arkhe.github.io">
+  <a href="https://el-arkhe.github.io" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Arkhe-Multiomics-purple?style=flat" alt="El Arkhe">
   </a>
 
-  <a href="https://github.com/cyntsc">
-    <img src="https://img.shields.io/badge/GitHub-cyntsc-black?style=flat&amp;logo=github" alt="GitHub">
-  </a>
-
-  <a href="https://orcid.org/0000-0002-6877-514X">
+  <a href="https://orcid.org/0000-0002-6877-514X" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/ORCID-Researcher-green?style=flat&amp;logo=orcid" alt="ORCID">
   </a>
 
@@ -156,7 +152,7 @@ I lead bioinformatics projects from the scientific question to a result a team c
 
 My research experience spans **human neurogenomics and plant molecular biology**, with hands-on expertise in single-nucleus transcriptomics, chromatin accessibility and spatial data.
 
-As founder of **[Arkhe MultiOmics](https://el-arkhe.github.io)**, I lead consulting and training projects for academic research groups and biotech companies.
+As founder of <a href="https://el-arkhe.github.io" target="_blank" rel="noopener noreferrer"><strong>Arkhe MultiOmics</strong></a>, I lead consulting and training projects for academic research groups and biotech companies.
 
 ---
 
@@ -177,16 +173,21 @@ Every project follows the same principles, whatever the dataset:
 <!-- Confirm with each client before publishing; keep descriptions anonymized. -->
 
 **Single-cell RNA-seq training** · Arkhe MultiOmics, 2026  
-Hands-on workshop built on real datasets, with openly available materials ([GitHub](https://github.com/el-arkhe/scrnaseq-workshop)).
+Hands-on workshop built on real datasets, with openly available materials <a href="https://github.com/el-arkhe/scrnaseq-workshop" target="_blank" rel="noopener noreferrer">on Arkhe-GitHub, 2026</a>.
 
 **Single-nucleus transcriptomics for target discovery** · US biotech · 2026  
-Hypothalamic snRNA-seq analysis (~36,000 nuclei, three preparations) to assess where a transcriptional regulator and its partner factors are expressed. Delivered staged reports, a quantitative definition of "cell-type restricted" expression, and a reproducible environment the client's team can rerun.
+Hypothalamic 10x snRNA-seq analysis (~36,000 nuclei, three preparations) to assess where a transcriptional regulator and its partner factors are expressed.   
+Delivered code, staged reports, a quantitative definition of "cell-type restricted" expression, and a reproducible environment the client's team can rerun.
 
 **Multi-omic spatial mapping of the human habenula** · Lieber Institute for Brain Development · 2023-2026  
-Contributed to collaborative neurogenomics research integrating single-nucleus RNA-seq, chromatin accessibility and spatial transcriptomics ([preprint, 2026](https://www.biorxiv.org/content/10.64898/2026.09.30.755667v2)).
+Contributed to collaborative neurogenomics research integrating 10x multiomic snRNA-seq + snATAC-seq (chromatin accessibility) and spatial transcriptomics (SRT) data.  
+ Led the computational work, methods and data curation to formal analysis, visualization and the first draft of the paper.   
+ Available on <a href="https://www.biorxiv.org/content/10.64898/2026.09.30.755667v2" target="_blank" rel="noopener noreferrer">BioRxiv preprint Server, 2026</a>.
 
-**Co-expression network analysis of plant defense** · CICY · Genes · 2018-2023 
-Led the computational work, from software, methods and data curation to formal analysis, visualization and the first draft of the paper. Integrated 25 public Arabidopsis RNA-seq samples from three fungal infections and healthy controls into one reproducible pipeline, then compared co-expression networks of healthy and infected plants. This identified an infection-specific gene module linked to both main pathogens and enriched for defense functions ([Network Analysis of Publicly Available RNA-seq Provides Insights into the Molecular Mechanisms of Plant Defense against Multiple Fungal Pathogens in Arabidopsis thaliana, 2023](https://www.mdpi.com/2073-4425/14/12/2223)).
+**Co-expression network analysis of plant defense** · Centro de Investigación Científica de Yucatán (CICY) · 2018-2023   
+Contributed to study plant-pathogen gene interactions that response to ascomycete fungi in *Arabidopsis Thaliana*. This work integrated Illumina bulk RNA-seq data compared co-expression networks of healthy and infected plants, identifing one infection-specific gene module linked to two pathogens and enriched for defense functions.   
+Led the biology and computational work, methods and data curation to formal analysis, visualization and full draft of the paper.   
+Available on  <a href="https://www.mdpi.com/2073-4425/14/12/2223" target="_blank" rel="noopener noreferrer">Network Analysis of Publicly Available RNA-seq Provides Insights into the Molecular Mechanisms of Plant Defense against Multiple Fungal Pathogens in Arabidopsis thaliana, 2023</a>.
 
 ---
 
@@ -218,11 +219,11 @@ Montgomery KD, Werner JM, Eagles NJ, Liu C, **Cardinault CS**, Bach SV, Chandra 
 [Multi-omic spatial mapping of the human habenula defines the molecular and anatomical organization of medial and lateral subregions.](https://www.biorxiv.org/content/10.64898/2026.09.30.755667v2)  
 ***bioRxiv.*** 2026. **Preprint.** DOI: 10.64898/2026.09.30.755667
 
-Soto-Cardinault C, Childs KL, Góngora-Castillo E.  
+**Soto-Cardinault C,** Childs KL, Góngora-Castillo E.  
 [Network Analysis of Publicly Available RNA-seq Provides Insights into the Molecular Mechanisms of Plant Defense against Multiple Fungal Pathogens in *Arabidopsis thaliana*.](https://pubmed.ncbi.nlm.nih.gov/38137044/)  
 ***Genes (Basel).*** 2023 Dec 16;14(12):2223
 
-Soto-Cardinault CG, Duarte-Aké F, De-la-Peña C, Góngora-Castillo E.  
+**Soto-Cardinault CG,** Duarte-Aké F, De-la-Peña C, Góngora-Castillo E.  
 [DNA Methylation and Transcriptomic Next-Generation Technologies in Cereal Genomics.](https://pubmed.ncbi.nlm.nih.gov/31541439/)  
 ***Methods Mol Biol.*** 2020;2072:65–84
 
@@ -277,4 +278,8 @@ I work with **research laboratories, principal investigators, biotech and pharma
 
 ---
 
-*Last updated: December 2026*
+*Updated: December 2026*
+
+![Visitors](https://visitor-badge.laobi.icu/badge?page_id=el-arkhe.scrnaseq-workshop)
+
+© Arkhe Multiomics

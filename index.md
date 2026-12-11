@@ -14,7 +14,7 @@ permalink: /
     <img src="https://img.shields.io/badge/Arkhe-Multiomics-purple?style=flat" alt="El Arkhe">
   </a>
 
-  <a href="https://orcid.org/0000-0002-6877-514X">
+  <a href="https://orcid.org/0000-0002-6877-514X" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/ORCID-Researcher-green?style=flat&amp;logo=orcid" alt="ORCID">
   </a>
 
@@ -44,6 +44,8 @@ Thank you for visiting my website.
 *Cynthia Soto-Cardinault*
 
 ---
+
+*Updated: December 2026*
 
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=el-arkhe.scrnaseq-workshop)
 
