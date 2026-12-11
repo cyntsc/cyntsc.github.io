@@ -10,12 +10,8 @@ permalink: /
     <img src="https://img.shields.io/badge/Email-Contact_Me-red?style=flat&amp;logo=gmail" alt="Email">
   </a>
 
-  <a href="https://el-arkhe.github.io">
+  <a href="https://el-arkhe.github.io" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Arkhe-Multiomics-purple?style=flat" alt="El Arkhe">
-  </a>
-
-  <a href="https://github.com/cyntsc">
-    <img src="https://img.shields.io/badge/GitHub-cyntsc-black?style=flat&amp;logo=github" alt="GitHub">
   </a>
 
   <a href="https://orcid.org/0000-0002-6877-514X">
