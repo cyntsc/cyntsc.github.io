@@ -4,11 +4,13 @@ nav_order: 0
 permalink: /
 ---
 
+#### Founder of Arkhe MultiOmics
+Computational Biologist | Multiomics Specialist | Data Scientist
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Cynthia%20SC-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/cynthiacardinault/) 
 [![Arkhe MultiOmics](https://img.shields.io/badge/Arkhe-Consulting%20%26%20Training-purple?style=flat)](https://el-arkhe.github.io/)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-red?style=flat&logo=gmail)](mailto:elarkhe@gmail.com)
 
-#### Founder of Arkhe MultiOmics | Computational Biologist | Single-Cell & Multi-Omics Data Scientist
 ---
 
 Hi, I'm Cynthia 👋
