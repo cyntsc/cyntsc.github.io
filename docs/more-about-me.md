@@ -94,6 +94,13 @@ permalink: /more-about-me/
   <div class="profile-intro">
 
     <h2>Cynthia Soto-Cardinault, PhD</h2>
+    
+    <p class="profile-founder">
+      Founder &amp; Lead Scientist,
+      <a href="https://el-arkhe.github.io" target="_blank" rel="noopener noreferrer">
+        Arkhe MultiOmics
+      </a>
+    </p>
 
     <div class="profile-role">
       Computational Biology Consultant &amp; Multi-Omics Specialist
@@ -103,13 +110,6 @@ permalink: /more-about-me/
       Single-cell, single-nucleus &amp; spatial omics ·
       Reproducible bioinformatics workflows
     </div>
-
-    <p class="profile-founder">
-      Founder &amp; Lead Scientist,
-      <a href="https://el-arkhe.github.io">
-        Arkhe MultiOmics
-      </a>
-    </p>
 
   </div>
 
