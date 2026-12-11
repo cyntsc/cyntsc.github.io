@@ -4,11 +4,27 @@ nav_order: 0
 permalink: /
 ---
 
-### Founder of Arkhe Multiomics
-Computational Biology Consultant & Multi-Omics Data Specialist
+</div>
 
-[![Arkhe MultiOmics](https://img.shields.io/badge/Arkhe-Consulting%20%26%20Training-purple?style=flat)](https://el-arkhe.github.io/)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-red?style=flat&logo=gmail)](mailto:elarkhe@gmail.com)
+<div class="profile-links">
+
+  <a href="mailto:elarkhe@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-red?style=flat&amp;logo=gmail" alt="Email">
+  </a>
+
+  <a href="https://el-arkhe.github.io">
+    <img src="https://img.shields.io/badge/Arkhe-Multiomics-purple?style=flat" alt="El Arkhe">
+  </a>
+
+  <a href="https://github.com/cyntsc">
+    <img src="https://img.shields.io/badge/GitHub-cyntsc-black?style=flat&amp;logo=github" alt="GitHub">
+  </a>
+
+  <a href="https://orcid.org/0000-0002-6877-514X">
+    <img src="https://img.shields.io/badge/ORCID-Researcher-green?style=flat&amp;logo=orcid" alt="ORCID">
+  </a>
+
+</div>
 
 ---
 
